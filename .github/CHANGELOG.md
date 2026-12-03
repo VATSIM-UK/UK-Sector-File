@@ -1,3 +1,6 @@
+# Changes from release 2026/12 to 2026/13
+1. Bug - Improved next sector prediction for ELDAX arrivals from Dover to TC SW
+
 # Changes from release 2026/11 to 2026/12
 1. AIRAC (2612) - Split Aberdeen (EGPD) CTA 3 - thanks to @PLM1995
 2. AIRAC (2612) - Added Aberdeen (EGPD) RNP fixes'
