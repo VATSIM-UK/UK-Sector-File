@@ -3,6 +3,7 @@
 2. Bug - Added missing LAC Dover sector ownership between FL195 and FL265 in the La Manche delegation
 3. Bug - Fixed internal MPC standing agreement (COPX) for MTMA inbounds to ensure correct vertical profile in Scottish Borders
 4. Bug - Fixed level display (COPX) for Scottish TMA inbounds from Scottish to ScTMA APP positions
+5. Bug - Fixed various agreements/COPX - removing duplicates and improved display for vertical transfers during split operations
 
 # Changes from release 2026/11 to 2026/12
 1. AIRAC (2612) - Split Aberdeen (EGPD) CTA 3 - thanks to @PLM1995

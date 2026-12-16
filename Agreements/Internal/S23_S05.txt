@@ -1,27 +1,18 @@
-COPX:EGLL:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGWU:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-
-COPX:EGKK:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-
-COPX:EGGW:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGSC:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-
-COPX:EGLC:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGKB:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGMC:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGTO:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-
-COPX:EGLF:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGLK:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGTF:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGVO:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGTD:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGHL:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-
-COPX:EGHI:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-COPX:EGHH:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
-
-COPX:EGSS:*:BIBPE:*:*:London S23:London S5:26000:*:^BIBPE
-
-COPX:EGBB:*:OZZIL:*:*:London S23:London S5:26000:*:^OZZIL
-COPX:EGBB:*:FELCA:*:*:London S23:London S5:26000:*:^FELCA
+COPX:EGLL:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGWU:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGKK:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGSS:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGSC:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGGW:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGLC:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGKB:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGMC:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGTO:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGLF:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGHL:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGLK:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGTD:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGTF:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGVO:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGHI:*:*:*:*:London S23:London S5:26000:*:^
+COPX:EGHH:*:*:*:*:London S23:London S5:26000:*:^
