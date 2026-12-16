@@ -56,3 +56,19 @@ ALTOWNER:Observing LON_S_CTR:TCGS:TCSW:TCS:TC:LSF:LH:LGS:O:LMEN:LS:LSC:L
 ALTOWNER:Observing LON_SC_CTR:TCGS:TCSW:TCS:TC:LSF:LH:LS:LGS:O:LMEN:LSC:L
 ALTOWNER:Observing London FIR:TCGS:LGS:O:LMEN:TCSW:TCS:TC:LSF:LH:LS:LSC:L
 BORDER:LTC48:LTC49:LTC51:LTC22a
+
+; Pseudo-sector to enable direct next sector prediction from S17 to TC SW for traffic subject to the
+; ELDAX FL180 standing agreement. The predicted descent profile would otherwise result in traffic
+; remaining at FL180 in S18 before TC SW when we want S18 to 'skip' the traffic.
+;
+; The corridor follows the ELDAX-NOTGI track, extending 0.8 NM either side and clipped to the
+; adjacent sector boundaries. Its length accommodates EuroScope's apparent one-minute trajectory
+; sampling interval.
+;
+; Guest ownership in S18 is also granted to TCSW/S/BBX to ensure correct onward next sector
+; prediction to EGLF or SOLENT, as appropriate.
+SECTOR:London TC SW ELDAX (175-185):17500:18500
+OWNER:TCSW:TCS:TC
+ALTOWNER:Observing LTC_S_CTR:TCGS:TCSW:LGS:O:LMEN:TCS:TC
+ALTOWNER:Observing LTC_CTR:TCGS:TCSW:TCS:LGS:O:LMEN:TC
+BORDER:TCSW_ELDAX
