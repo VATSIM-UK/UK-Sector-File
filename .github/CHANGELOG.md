@@ -1,3 +1,5 @@
+1. AIRAC (2612) - Removed stand 31 at Newcastle (EGNT) - @rhys1573 (Rhys Worlock)
+
 # Changes from release 2026/12 to 2026/13
 1. Bug - Improved next sector prediction for ELDAX arrivals from Dover to TC SW
 2. Bug - Added missing LAC Dover sector ownership between FL195 and FL265 in the La Manche delegation
