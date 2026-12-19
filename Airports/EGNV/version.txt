@@ -1,2 +1,0 @@
-public	3.2.14.0	3.2.14	https://www.euroscope.hu/wp/installation/
-plug-in	1.0	OCC View	X
