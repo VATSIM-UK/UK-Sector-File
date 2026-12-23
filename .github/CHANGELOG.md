@@ -5,7 +5,7 @@
 4. Bug - Fixed level display (COPX) for Scottish TMA inbounds from Scottish to ScTMA APP positions
 5. Bug - Fixed various agreements/COPX - removing duplicates and improved display for vertical transfers during split operations
 6. Enhancement - Added Luton (EGGW) ZAGZO approach transitions as pseudo-STARs - thanks to @vatglasses-dev
-7. AIRC (2613) - Changed Inverness (EGPE) ATIS Frequency
+7. AIRC (2613) - Updated Inverness (EGPE) ATIS frequency
 
 # Changes from release 2026/11 to 2026/12
 1. AIRAC (2612) - Split Aberdeen (EGPD) CTA 3 - thanks to @PLM1995
