@@ -1,4 +1,25 @@
-x. AIRAC (2613) - Updated Isle of Man (EGNS) SMAA sectors - thanks to @Liaely (Lily Unitt)
+# Changes from release 2026/12 to 2026/13
+1. Bug - Improved next sector prediction for ELDAX arrivals from Dover to TC SW
+2. Bug - Added missing LAC Dover sector ownership between FL195 and FL265 in the La Manche delegation
+3. Bug - Fixed internal MPC standing agreement (COPX) for MTMA inbounds to ensure correct vertical profile in Scottish Borders
+4. Bug - Fixed level display (COPX) for Scottish TMA inbounds from Scottish to ScTMA APP positions
+5. Bug - Fixed various agreements/COPX - removing duplicates and improved display for vertical transfers during split operations
+6. Enhancement - Added Luton (EGGW) ZAGZO approach transitions as pseudo-STARs - thanks to @vatglasses-dev
+7. AIRAC (2613) - Updated Inverness (EGPE) ATIS frequency
+8. AIRAC (2608) - Relocated Teesside (EGNV) Stand 6 - @rhys1573 (Rhys Worlock)
+9. AIRAC (2613) - Removed stand 31 at Newcastle (EGNT) - @rhys1573 (Rhys Worlock)
+10. AIRAC (2613) - Updated Barra (EGPR) Runway Designators and RNP approach fixes
+11. AIRAC (2613) - Updated Isle of Man (EGNS) SMAA sectors - thanks to @Liaely (Lily Unitt)
+
+# Changes from release 2026/11 to 2026/12
+1. AIRAC (2612) - Split Aberdeen (EGPD) CTA 3 - thanks to @PLM1995
+2. AIRAC (2612) - Added Aberdeen (EGPD) RNP fixes
+3. AIRAC (2612) - Revised Luton (EGGW) SIDs - MATCH/DET RWY 25 conventional SIDs deprecated; 5LNCs added to RODNI & OLNEY SIDs
+4. Bug - Fixed incorrectly archived Jersey (EGJJ) SIDs/STARs - thanks to @Liaely (Lily Unitt)
+5. AIRAC (2612) - Defined Culdrose (EGDR) RNP approaches - thanks to @Liaely (Lily Unitt)
+6. Enhancement - Significant tidy up of Standing Agreement display (COPX lines) to reflect vMATS/ALDs
+7. Enhancement - Added additional alternative ownership positions on LTC and SCL - @rhys1573 (Rhys Worlock)
+8. Bug - Fixed French APP position recognition, ownership and agreement (COPX) display, particularly Rennes LFRN
 
 # Changes from release 2026/10 to 2026/11
 1. Enhancement - Standardise Shoreham (EGKA) Approach callsign - thanks to @PLM1995

@@ -1,0 +1,10 @@
+COPX:*:*:*:EGCC:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGGP:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGNR:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGNM:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGNH:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGNO:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGNJ:*:London S34:London S28:*:30000:|
+
+COPX:*:*:*:EGNT:*:London S34:London S28:*:30000:|
+COPX:*:*:*:EGNV:*:London S34:London S28:*:30000:|

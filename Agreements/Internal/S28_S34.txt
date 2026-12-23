@@ -1,0 +1,17 @@
+COPX:EGLL:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGWU:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGKK:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGSS:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGSC:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGGW:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGLC:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGKB:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGMC:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGHI:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGHH:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGLF:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGHL:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGLK:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGTD:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGTF:*:*:*:*:London S28:London S34:29000:*:^
+COPX:EGVO:*:*:*:*:London S28:London S34:29000:*:^

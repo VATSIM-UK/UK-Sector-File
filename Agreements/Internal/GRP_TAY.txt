@@ -1,18 +1,18 @@
-COPX:*:*:NEXUS:EGPD:*:Grampian:Tay:*:26000:|NEXUS
+COPX:*:*:NEXUS:EGPD:*:Grampian:Tay:*:26000:|
 
 COPX:*:*:GRICE:EGPD:*:Grampian:Tay:*:26000:GRICE
 COPX:*:*:FINDO:EGPD:*:Grampian:Tay:*:26000:FINDO15
 
 COPX:*:*:ERSON:EGPE:*:Grampian:Tay:*:26000:ERSON5
 
-COPX:*:*:INBAS:EGPK:*:Grampian:Tay:*:26000:|INBAS
+COPX:*:*:INBAS:EGPK:*:Grampian:Tay:*:26000:|
 
-COPX:*:*:RUGID:EGPN:*:Grampian:Tay:*:26000:|RUGID
-COPX:*:*:RUGID:EGPT:*:Grampian:Tay:*:26000:|RUGID
-COPX:*:*:RUGID:EGPL:*:Grampian:Tay:*:26000:|RUGID
-COPX:*:*:RUGID:EGPU:*:Grampian:Tay:*:26000:|RUGID
-COPX:*:*:RUGID:EGQL:*:Grampian:Tay:*:26000:|RUGID
+COPX:*:*:*:EGPN:*:Grampian:Tay:*:26000:|
+COPX:*:*:*:EGPT:*:Grampian:Tay:*:26000:|
+COPX:*:*:*:EGPL:*:Grampian:Tay:*:26000:|
+COPX:*:*:*:EGPU:*:Grampian:Tay:*:26000:|
+COPX:*:*:*:EGQL:*:Grampian:Tay:*:26000:|
 
-COPX:*:*:LAGAV:EGPH:*:Grampian:Tay:*:26000:|LAGAV
-COPX:*:*:LAGAV:EGPF:*:Grampian:Tay:*:26000:|LAGAV
-COPX:*:*:LAGAV:EGPG:*:Grampian:Tay:*:26000:|LAGAV
+COPX:*:*:*:EGPH:*:Grampian:Tay:*:26000:|
+COPX:*:*:*:EGPF:*:Grampian:Tay:*:26000:|
+COPX:*:*:*:EGPG:*:Grampian:Tay:*:26000:|
