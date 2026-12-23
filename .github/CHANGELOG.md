@@ -7,6 +7,7 @@
 6. Enhancement - Added Luton (EGGW) ZAGZO approach transitions as pseudo-STARs - thanks to @vatglasses-dev
 7. AIRAC (2613) - Updated Inverness (EGPE) ATIS frequency
 8. AIRAC (2608) - Relocated Teesside (EGNV) Stand 6 - @rhys1573 (Rhys Worlock)
+9. AIRAC (2613) - Removed stand 31 at Newcastle (EGNT) - @rhys1573 (Rhys Worlock)
 
 # Changes from release 2026/11 to 2026/12
 1. AIRAC (2612) - Split Aberdeen (EGPD) CTA 3 - thanks to @PLM1995
