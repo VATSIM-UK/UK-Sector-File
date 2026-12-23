@@ -1,5 +1,3 @@
-1. AIRAC (2608) - Teesside (EGNV) Relocated stand 6 - @rhys1573 (Rhys Worlock)
-
 # Changes from release 2026/12 to 2026/13
 1. Bug - Improved next sector prediction for ELDAX arrivals from Dover to TC SW
 2. Bug - Added missing LAC Dover sector ownership between FL195 and FL265 in the La Manche delegation
@@ -7,6 +5,7 @@
 4. Bug - Fixed level display (COPX) for Scottish TMA inbounds from Scottish to ScTMA APP positions
 5. Bug - Fixed various agreements/COPX - removing duplicates and improved display for vertical transfers during split operations
 6. Enhancement - Added Luton (EGGW) ZAGZO approach transitions as pseudo-STARs - thanks to @vatglasses-dev
+7. AIRAC (2608) - Relocated Teesside (EGNV) Stand 6 - @rhys1573 (Rhys Worlock)
 
 # Changes from release 2026/11 to 2026/12
 1. AIRAC (2612) - Split Aberdeen (EGPD) CTA 3 - thanks to @PLM1995
